@@ -3,7 +3,7 @@ In this project, smartwatch is the host.
 
 
 The process of sending and receiving data is as follows:
-1. Send a 'Connect' request from your smartphone.
+1. Send a 'Connect' request from your smartphone to smartwatch.
 2. The data collection application runs automatically on the smartwatch.
 3. The data is displayed on your smartphone in real time.
 
