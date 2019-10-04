@@ -13,7 +13,7 @@ The data collected is as follows:
 * Gyroscope Rotation Vector Sensor: smartwatch angle
 
 
-The data sent to the smartphone is in String (JSON) format.
+The data sent to the smartphone to String (JSON) format.
 <pre>
 {
    'heartRate':'64',
