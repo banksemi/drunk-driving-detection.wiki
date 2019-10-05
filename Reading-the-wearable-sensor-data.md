@@ -31,3 +31,4 @@ The data sent to the smartphone to String (JSON) format.
    }
 }
 </pre>
+![Screenshot_2019-10-03-22-29-22](https://user-images.githubusercontent.com/17453822/66256761-244ecf00-e7cc-11e9-9d9f-119715d6cf36.png)
