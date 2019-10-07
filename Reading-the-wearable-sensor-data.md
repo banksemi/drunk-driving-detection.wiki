@@ -17,13 +17,14 @@ The data sent to the smartphone to String (JSON) format.
 <pre>
 {
    'heartRate':'64',
+   'light': 234,
    'motion':{
-      'Gyroscope':{
+      'gyroscope':{
          'x':0,
          'y':0,
          'z':0
       },
-      'GyroscopeRotation':{
+      'gyroscopeRotation':{
          'x':0,
          'y':0,
          'z':0
