@@ -1,6 +1,6 @@
 Project Structure
 
-### Data Set
+### Dataset
 <pre>
 Path: /Data
 Language: CSV
