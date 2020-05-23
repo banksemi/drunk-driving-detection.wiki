@@ -1,4 +1,4 @@
-
+# Table of Contents #
 1. Authentication
    1. [Login](#login)
    1. [Logout](#logout)
