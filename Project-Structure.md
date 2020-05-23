@@ -35,12 +35,13 @@ Language: Python
 </pre>
 이는 실제 사용자 정보를 처리하고 저장하는 Server와 분리되어, 요청이 들어왔을 때 사용자 데이터에 대해 음주 운전 여부를 판단하는 별도 서버이다. 따라서 API Server는 간단한 입출력, 저장 작업만 수행하고 무거운 프로세스는 Python Server로 분리되어 작동한다.
 
-### Web Interface
+### Web Application
 <pre>
 Path: /Test Project/Web Application
 Language: Angular8 (Javascript, HTML, CSS)
 </pre>
 이것은 Angular8을 기반으로 작성된 WEB 인터페이스이다. 이를 통해 사용자는 데이터를 전송하고, 다양한 그래프를 통해 결과를 확인할 수 있다.
+
 ### Data Analysis (optional)
 <pre>
 Path: /Test Project/Python Analysis
