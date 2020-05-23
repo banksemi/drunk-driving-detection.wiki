@@ -11,6 +11,7 @@ The data collected is as follows:
 * Heart Rate: Once every 60 seconds, measured for 30 seconds.
 * Gyroscope Sensor: Similar to acceleration
 * Gyroscope Rotation Vector Sensor: smartwatch angle
+* Light Sensor: smartwatch light
 
 
 The data sent to the smartphone to String (JSON) format.
