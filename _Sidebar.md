@@ -2,11 +2,12 @@
 
 <h1><a href="./Project-Structure">Project Structure</a></h1>
 <ul>
-<li><a href="./Home#main-goal">Data</a></li>
-<li><a href="./Home#member-info">SmartWatch</a></li>
-<li><a href="./Home#member-info">Python Server</a></li>
-<li><a href="./Home#member-info">Web Application</a></li>
-<li><a href="./Home#member-info">Python Analysis</a></li>
+<li><a href="./Project-Structure#dataset">Dataset</a></li>
+<li><a href="./Project-Structure#api-server">API Server</a></li>
+<li><a href="./Project-Structure#smartwatch-application">SmartWatch Application</a></li>
+<li><a href="./Project-Structure#data-analysis-server">Data Analysis Server</a></li>
+<li><a href="./Project-Structure#web-application">Web Application</a></li>
+<li><a href="./Project-Structure#data-analysis-optional">Data Analysis (optional)</a></li>
 </ul>
 <h1>About...</h1>
 <ul>
