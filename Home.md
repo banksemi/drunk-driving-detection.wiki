@@ -14,8 +14,26 @@ However, contrary to the general perception of these people, 15% of respondents 
 
 In other words, It is contradicting that people think driving drunk is dangerous but some of them drive drunk.
 
-# 프로젝트 목표
+# Objective
 
-앞의 두개의 결과는 실제 음주 운전이 위험하다는 것을 잘 인지하지만, 막상 음주 운전을 시도하게 되는 상황이 일어난 다는 것이다.
+We will help you stop trying to drive while you are drinking.
 
-따라서 사용자의 음주 패턴을 감지하고, 운전을 시도할 경우 경고 등을 통해 음주 운전을 차단하는 솔루션을 제안한다.
+The main features of our project are:
+
+1. ### **Drinking Detection**
+
+    We can measure drinking frequency, intensity!
+
+1. ### **Drinking Management**
+
+    This take appropriate action depending how much you drank.
+
+1. ### **No Separate Devices**
+
+    This project use only smartphones, smartwatch, beacons(optional device to catch driving attempts)
+
+1. ### **Early Driving Detection**
+
+    If user has already been drunk driving, it is a very dangerous situation!!
+
+    So We propose an early detection approach for drunk driving.
