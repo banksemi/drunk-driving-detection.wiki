@@ -1,4 +1,7 @@
 <h1><a href="./">Introduction</a></h1>
+<ul>
+<li><a href="./">Home</a></li>
+</ul>
 
 <h1><a href="./Project-Structure">Project Structure</a></h1>
 <ul>
@@ -9,6 +12,9 @@
 <li><a href="./Project-Structure#web-application">Web Application</a></li>
 <li><a href="./Project-Structure#data-analysis-optional">Data Analysis (optional)</a></li>
 </ul>
+
+<h1><a href="./">Installation</a></hi>
+
 <h1>About...</h1>
 <ul>
 <li><a href="./API-List">Web API</a></li>
