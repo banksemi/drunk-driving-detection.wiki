@@ -1,4 +1,4 @@
-<h1><a href="./">Introduction (Home)</a></h1>
+<h1><a href="./">Introduction</a></h1>
 
 <h1><a href="./Project-Structure">Project Structure</a></h1>
 <ul>
