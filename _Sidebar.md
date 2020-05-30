@@ -8,6 +8,6 @@
 
 <h1>About...</h1>
 <ul>
-<li><a href="./API-List">Web API</a></li>
-<li><a href="./Reading-the-wearable-sensor-data">Wearable Sensor Data</a></li>
+<li><a href="./API-List">4. Web API</a></li>
+<li><a href="./Reading-the-wearable-sensor-data">5. Wearable Sensor Data</a></li>
 </ul>
