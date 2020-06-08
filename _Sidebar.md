@@ -7,8 +7,8 @@
 
 <h1><a href="./">Installation</a></h1>
 <ul>
-<li><a href="./Installation">Server(web-based UI, API)</a></li>
-<li><a href="./Installation">Client(android+watch)</a></li>
+<li><a href="./Installation">Server (Web-based UI, API)</a></li>
+<li><a href="./Installation">Client (Android, Watch)</a></li>
 </ul>
 
 <h1>About...</h1>
