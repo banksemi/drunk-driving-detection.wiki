@@ -15,3 +15,8 @@ This page describes the overall structure of the project.
         1. It uses the beacon placed in the driver's seat to locate the user.
         1. If it is determined that the user has been seated in the driver's seat, an alert process is initiated.
         1. At this time, we can use multiple beacons to improve driver seat determination accuracy.
+
+
+
+
+If you know what works in more detail, Go to [Project-Structure page](https://github.com/banksemi/drunk-driving-detection/wiki/Project-Structure)
