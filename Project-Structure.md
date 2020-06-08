@@ -1,8 +1,9 @@
 # Project Structure
+This page describes the overall structure of the project.
 
-### 1. Dataset
+## Dataset
 <pre>
-Project Path: /Data
+Path: /Data
 Language: .CSV
 </pre>
 This is a training set for drinking detection. 
@@ -21,7 +22,7 @@ Here are the rules(regular expression):
 The current number of data is 22.
 Because data is clipped, the lack of datasets can be overcome.
 
-### 2. API Server
+### API Server
 <pre>
 Path: /Test Project/API Server
 Language: PHP
