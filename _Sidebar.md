@@ -2,9 +2,14 @@
 <ul>
 <li><a href="./">1. Home</a></li>
 <li><a href="./Project-Structure">2. Project Structure</a></li>
-<li><a href="./Installation">3. Installation</a></li>
 </ul>
 
+
+<h1><a href="./">Installation</a></h1>
+<ul>
+<li><a href="./Installation">Server(web-based UI, API)</a></li>
+<li><a href="./Installation">Client(android+watch)</a></li>
+</ul>
 
 <h1>About...</h1>
 <ul>
