@@ -1,17 +1,27 @@
-Project Structure
+#Project Structure
 
-### Dataset
+### 1. Dataset
 <pre>
-Path: /Data
-Language: CSV
+Project Path: /Data
+Language: .CSV
 </pre>
-이 프로젝트를 작동시키기 위한 기본 데이터셋.
-괄호 안에는 데이터 라벨, 사람 번호 순으로 되어있지만 실제로는 데이터 라벨부분만 사용하게 된다.
-현재 데이터는 22개로 구성되어있으며 데이터를 Clip시켜 부족한 데이터 한계를 극복한다.
+This is a training set for drinking detection. 
 
+This files located in this folder are automatically loaded by the API server.
 
+Here are the rules(regular expression):
+- [label, person's id] Type DateTime.csv
+- label: Categorical data (3 types) (cardio exercise, drink, nothing)
 
-### API Server
+    We have combined categories such as 'work out' and 'cardio exercise' into one. If you have a lot of data, you can separate it to make more granular predictions.
+
+- person's id: This is actually a deprecated variable. I just used it to know who is data.
+- type: This is the type of data. Only Health is used here.
+
+The current number of data is 22.
+Because data is clipped, the lack of datasets can be overcome.
+
+### 2. API Server
 <pre>
 Path: /Test Project/API Server
 Language: PHP
