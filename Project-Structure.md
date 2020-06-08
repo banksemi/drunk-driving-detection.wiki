@@ -1,4 +1,4 @@
-# Project Structure
+This page describes the overall structure of the project.
 ## Dataset
 <pre>
 Path: /Data
