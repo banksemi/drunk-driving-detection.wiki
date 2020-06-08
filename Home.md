@@ -2,7 +2,7 @@
 
 Drunk driving is actually one of the most problematic factors in driving.
 
-There are [survey data](https://kr.investing.com/news/economy/article-125518) surveyed by 'AXA 손해보험'.
+There are [survey data](https://kr.investing.com/news/economy/article-125518) surveyed by ['AXA'](https://axa.co.kr/).
 * Responded: 1300 people that have driver licenses over the age of 19
 * Method: Landline phone & Smartphone Application
 * Period: November 5-15, 2018
