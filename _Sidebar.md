@@ -2,19 +2,20 @@
 <ul>
 <li><a href="./">1. Home</a></li>
 <li><a href="./Architecture">2. Architecture</a></li>
-<li><a href="./Reading-the-wearable-sensor-data">3. Wearable Sensor Information</a></li>
+<li><a href="./Data-Analysis">3. Data Analysis</a></li>
 </ul>
 
 
 <h1>Installation</h1>
 <ul>
-<li><a href="./Project-Structure">0. Project Structure</a></li>
-<li><a href="./Installation">1. HW & SW Information</a></li>
-<li><a href="./Installation">Server (Web-based UI, API)</a></li>
-<li><a href="./Installation">Client (Android, Watch)</a></li>
+<li><a href="./Project-Structure">1. Project Structure</a></li>
+<li><a href="./Installation">2. HW & SW Information</a></li>
+<li><a href="./Installation">3. Server (API & Web-based UI)</a></li>
+<li><a href="./Installation">4. Client (Phone, Watch)</a></li>
 </ul>
 
-<h1>About...</h1>
+<h1>Detail</h1>
 <ul>
-<li><a href="./API-List">4. Web API</a></li>
+<li><a href="./API-List">1. Web API</a></li>
+<li><a href="./API-List">2. Used Framework</a></li>
 </ul>
