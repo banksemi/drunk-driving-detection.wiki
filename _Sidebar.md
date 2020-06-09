@@ -1,7 +1,7 @@
 <h1>Introduction</h1>
 <ul>
 <li><a href="./">1. Home</a></li>
-<li><a href="./Architecture">2. Architecture</a></li>
+<li><a href="./System-Architecture">2. System Architecture</a></li>
 <li><a href="./Data-Analysis">3. Data Analysis</a></li>
 </ul>
 
