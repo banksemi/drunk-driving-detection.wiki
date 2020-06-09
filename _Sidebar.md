@@ -8,10 +8,11 @@
 
 <h1>Installation</h1>
 <ul>
-<li><a href="./Project-Structure">1. Project Structure</a></li>
-<li><a href="./Installation">2. HW & SW Information</a></li>
-<li><a href="./Installation">3. Server (API & Web-based UI)</a></li>
-<li><a href="./Installation">4. Client (Phone, Watch)</a></li>
+
+<li><a href="./Project-Structure">(미완) 1. Project Structure</a></li>
+<li><a href="./Installation">(미완) 2. HW & SW Information</a></li>
+<li>3. Server (API & Web-based UI)</li>
+<li>4. Client (Phone, Watch)</li>
 </ul>
 
 <h1>Detail</h1>
