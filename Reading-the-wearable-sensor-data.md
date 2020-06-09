@@ -53,4 +53,4 @@ In the environment we investigated, drinking mostly occurred in dark environment
 
 This is one point that distinguishes drinking from exercise.
 
-![image](https://user-images.githubusercontent.com/17453822/84111913-c6613e00-aa62-11ea-93df-840ed3b5df77.png)
+![image](https://user-images.githubusercontent.com/17453822/84111992-e7299380-aa62-11ea-9731-deb41dede6a0.png)
