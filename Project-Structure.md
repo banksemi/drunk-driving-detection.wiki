@@ -3,21 +3,21 @@ This page describes the overall structure of the project.
 # Server
 The elements here should always be running on the server.
 
-### Web Application
+### 1. Web Application Server
 
 - Path: /Test Project/Web Application
 - Language: Angular8 (Javascript, HTML, CSS)
 
   This is a WEB interface based on Angular8. Through this, the user can transmit data and check the results through various graphs.
 
-### API Server
+### 2. API Server
 
 - Path: /Test Project/API Server
 - Language: PHP
 
   This is a PHP based server. It is the main server that stores user information and processes API requests from users.
 
-### Data Analysis Server
+### 3. Data Analysis Server
 
 - Path: /Test Project/Python Server
 - Language: Python
@@ -28,7 +28,7 @@ The elements here should always be running on the server.
 
 # Client (User)
 
-### Smartphone Application
+### 4. Smartphone Application
 
 - Path: /Test Project/Provider(Tizen)_Consumer(Android)
 - Language: Java
@@ -38,7 +38,7 @@ The elements here should always be running on the server.
 
   But It is the role of the smartphone to determine whether or not you are sitting in the driver's seat through a beacon.
 
-### SmartWatch Application
+### 5. SmartWatch Application
 
 - Path: /Test Project/Provider(Tizen)_Consumer(Android)
 - Language: Javascript, HTML, CSS
@@ -48,7 +48,7 @@ The elements here should always be running on the server.
   you can be found in more detail on the ['Data Analysis' page](https://github.com/banksemi/drunk-driving-detection/wiki/Data-Analysis).
 
 # Etc.
-### Dataset
+### 6. Dataset
 
 - Path: /Data
 - Language: .CSV
@@ -69,7 +69,7 @@ The elements here should always be running on the server.
 
     The current number of data is 22. Because data is clipped, the lack of datasets can be overcome.
 
-### Data Analysis (optional)
+### 7. Data Analysis (optional)
 
 - Path: /Test Project/Python Analysis
 - Language: Python
