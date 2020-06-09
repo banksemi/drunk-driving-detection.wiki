@@ -1,59 +1,63 @@
 This page describes the overall structure of the project.
 ## Dataset
-<pre>
-Path: /Data
-Language: .CSV
-</pre>
-This is a training set for drinking detection. 
 
-This files located in this folder are automatically loaded by the API server.
+- Path: /Data
+- Language: .CSV
 
-Here are the rules(regular expression):
-- [label, person's id] Type DateTime.csv
-- label: Categorical data (3 types) (cardio exercise, drink, nothing)
+  This is a training set for drinking detection. 
 
-    We have combined categories such as 'work out' and 'cardio exercise' into one. If you have a lot of data, you can separate it to make more granular predictions.
+  This files located in this folder are automatically loaded by the API server.
 
-- person's id: This is actually a deprecated variable. I just used it to know who is data.
-- type: This is the type of data. Only Health is used here.
+  Here are the rules(regular expression):
 
-The current number of data is 22.
-Because data is clipped, the lack of datasets can be overcome.
+    - [label, person's id] Type DateTime.csv
 
-### API Server
-<pre>
-Path: /Test Project/API Server
-Language: PHP
-</pre>
-이것은 사용자 정보를 보관하고 API 요청시 데이터를 전달하기 위해 작동되는 PHP 서버이다.
-세부 정보는 API Server 란 참조
+    - label: Categorical data (3 types) (cardio exercise, drink, nothing)
+        - We have combined categories such as 'work out' and 'cardio exercise' into one. If you have a lot of data, you can separate it to make more granular predictions.
 
-### SmartWatch Application
-<pre>
-Path: /Test Project/Provider(Tizen)_Consumer(Android)
-Language: Javascript, HTML, CSS
-</pre>
-이는 사용자의 스마트워치를 기반으로 timestamp, heartrate, gyroscope, gyroscope_rotation, light
-5개의 값을 읽어들여 블루투스로 연결된 스마트폰으로 전송하는 역할을 수행하는 어플리케이션이다.
-세부 정보는 SmartWatch 란 참조
+    - person's id: This is actually a deprecated variable. I just used it to know who is data.
+    - type: This is the type of data. Only Health is used here.
 
-### Data Analysis Server
-<pre>
-Path: /Test Project/Python Server
-Language: Python
-</pre>
-이는 실제 사용자 정보를 처리하고 저장하는 Server와 분리되어, 요청이 들어왔을 때 사용자 데이터에 대해 음주 운전 여부를 판단하는 별도 서버이다. 따라서 API Server는 간단한 입출력, 저장 작업만 수행하고 무거운 프로세스는 Python Server로 분리되어 작동한다.
+    The current number of data is 22. Because data is clipped, the lack of datasets can be overcome.
 
-### Web Application
-<pre>
-Path: /Test Project/Web Application
-Language: Angular8 (Javascript, HTML, CSS)
-</pre>
-이것은 Angular8을 기반으로 작성된 WEB 인터페이스이다. 이를 통해 사용자는 데이터를 전송하고, 다양한 그래프를 통해 결과를 확인할 수 있다.
+## API Server
 
-### Data Analysis (optional)
-<pre>
-Path: /Test Project/Python Analysis
-Language: Python
-</pre>
-이것은 Python 데이터 분석 작업을 수행할 때, 데이터 분포 및 모델 테스트를 쉽게 진행할 수 있도록 jupyter 를 기반으로 작성된 노트 파일이다. 실제 서비스에서는 사용되지 않는다.
+- Path: /Test Project/API Server
+- Language: PHP
+
+  This is a PHP based server. It is the main server that stores user information and processes API requests from users.
+
+## SmartWatch Application
+
+- Path: /Test Project/Provider(Tizen)_Consumer(Android)
+- Language: Javascript, HTML, CSS
+
+  It reads the sensor of the smart watch and sends it to the smartphone. It collects various sensor information.
+ 
+  you can be found in more detail on the ['Data Analysis' page](https://github.com/banksemi/drunk-driving-detection/wiki/Data-Analysis).
+
+## Data Analysis Server
+
+- Path: /Test Project/Python Server
+- Language: Python
+
+  It is a server that judges whether or not to drunk driving on user data when a user request is received.
+
+  It is separate from the main server that processes real user information. It communicates with API Server through socket. Since this server is separate, it has the advantage of being able to run heavy process that require Python machine learning on different containers and PCs.
+
+
+## Web Application
+
+- Path: /Test Project/Web Application
+- Language: Angular8 (Javascript, HTML, CSS)
+
+  This is a WEB interface based on Angular8. Through this, the user can transmit data and check the results through various graphs.
+
+## Data Analysis (optional)
+
+- Path: /Test Project/Python Analysis
+- Language: Python
+
+This is a note file(based on jupyter). It makes it easy to check the statistics of our dataset.
+
+However, it is not used in the actual service environment.
