@@ -67,5 +67,5 @@ When you do something like eating or drinking, the acceleration hardly changes b
 
 Therefore, this is also the main point that distinguishes exercise from drinking with light sensors.
 
-    acceleration = sqrt( x*x + y*y + z*z)
+    acceleration value = sqrt( x*x + y*y + z*z)
 ![image](https://user-images.githubusercontent.com/17453822/84112626-0e349500-aa64-11ea-8f80-b539fd739292.png)
