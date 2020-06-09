@@ -31,3 +31,26 @@ The data sent to the smartphone to String (JSON) format.
 # Data Analysis
 We classify this data using machine learning.
 However, before using machine learning, we checked the distribution and characteristics of the data.
+
+## Heart Rate
+This is the closest column for drinking. Drinking alcohol usually improves your heart rate.
+
+The X axis is seconds and the Y axis is heart rate.
+The 'red point' is the outlier data, and the 'purple star' means 10-minute heart rate.
+![image](https://user-images.githubusercontent.com/17453822/84111294-97969800-aa61-11ea-86b0-79b7f529f7ce.png)
+
+**However, heart rate alone cannot distinguish between exercise and alcohol.
+Both have increasing patterns.**
+
+![image](https://user-images.githubusercontent.com/17453822/84111560-2d322780-aa62-11ea-806a-7b9990915971.png)
+
+
+## Light data
+
+'Light data' means illuminance.
+
+In the environment we investigated, drinking mostly occurred in dark environments. However, the workout generally took place in a bright environment.
+
+This is one point that distinguishes drinking from exercise.
+
+![image](https://user-images.githubusercontent.com/17453822/84111913-c6613e00-aa62-11ea-93df-840ed3b5df77.png)
