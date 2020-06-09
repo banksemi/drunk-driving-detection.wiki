@@ -54,3 +54,18 @@ In the environment we investigated, drinking mostly occurred in dark environment
 This is one point that distinguishes drinking from exercise.
 
 ![image](https://user-images.githubusercontent.com/17453822/84111992-e7299380-aa62-11ea-9731-deb41dede6a0.png)
+
+## Acceleration
+
+When moving the arm wearing the smart watch, the acceleration sensor changes.
+
+**The important point here is that the right-handed person wears a smartwatch on his left arm.**
+
+This seems to make the smartphone's acceleration sensor meaningless, but it doesn't. 
+
+When you do something like eating or drinking, the acceleration hardly changes because it's hard to keep moving your left hand when eating for 30-40 minutes. However, in the case of exercise, both hands are moved.
+
+Therefore, this is also the main point that distinguishes exercise from drinking with light sensors.
+
+    acceleration = sqrt( x*x + y*y + z*z)
+![image](https://user-images.githubusercontent.com/17453822/84112626-0e349500-aa64-11ea-8f80-b539fd739292.png)
