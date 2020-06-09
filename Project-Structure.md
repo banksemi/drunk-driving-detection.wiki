@@ -1,7 +1,6 @@
 This page describes the overall structure of the project.
 
 # Server
-The elements here should always be running on the server.
 
 ### 1. Web Application Server
 
