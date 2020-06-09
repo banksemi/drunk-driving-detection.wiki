@@ -1,5 +1,4 @@
-# Architecture
-This page describes the overall structure of the project.
+# Overall
 ![image](https://user-images.githubusercontent.com/17453822/84065809-e90e3b00-a9ff-11ea-91a5-c96fdfd58ec6.png)
 
 ## Main Process
