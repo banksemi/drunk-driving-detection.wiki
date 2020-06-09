@@ -1,5 +1,54 @@
 This page describes the overall structure of the project.
-## Dataset
+
+# Server
+The elements here should always be running on the server.
+
+### Web Application
+
+- Path: /Test Project/Web Application
+- Language: Angular8 (Javascript, HTML, CSS)
+
+  This is a WEB interface based on Angular8. Through this, the user can transmit data and check the results through various graphs.
+
+### API Server
+
+- Path: /Test Project/API Server
+- Language: PHP
+
+  This is a PHP based server. It is the main server that stores user information and processes API requests from users.
+
+### Data Analysis Server
+
+- Path: /Test Project/Python Server
+- Language: Python
+
+  It is a server that judges whether or not to drunk driving on user data when a user request is received.
+
+  It is separate from the main server that processes real user information. It communicates with API Server through socket. Since this server is separate, it has the advantage of being able to run heavy process that require Python machine learning on different containers and PCs.
+
+# Client (User)
+
+### Smartphone Application
+
+- Path: /Test Project/Provider(Tizen)_Consumer(Android)
+- Language: Java
+  This is simply for connecting a smartwatch and a web server. The actual UI is implemented on the web.
+  
+  The smartphone is implemented to transmit the collected sensor information to the server using the API at regular time intervals and to check the results.
+
+  But It is the role of the smartphone to determine whether or not you are sitting in the driver's seat through a beacon.
+
+### SmartWatch Application
+
+- Path: /Test Project/Provider(Tizen)_Consumer(Android)
+- Language: Javascript, HTML, CSS
+
+  It reads the sensor of the smart watch and sends it to the smartphone. It collects various sensor information.
+ 
+  you can be found in more detail on the ['Data Analysis' page](https://github.com/banksemi/drunk-driving-detection/wiki/Data-Analysis).
+
+# Etc.
+### Dataset
 
 - Path: /Data
 - Language: .CSV
@@ -20,40 +69,7 @@ This page describes the overall structure of the project.
 
     The current number of data is 22. Because data is clipped, the lack of datasets can be overcome.
 
-## API Server
-
-- Path: /Test Project/API Server
-- Language: PHP
-
-  This is a PHP based server. It is the main server that stores user information and processes API requests from users.
-
-## SmartWatch Application
-
-- Path: /Test Project/Provider(Tizen)_Consumer(Android)
-- Language: Javascript, HTML, CSS
-
-  It reads the sensor of the smart watch and sends it to the smartphone. It collects various sensor information.
- 
-  you can be found in more detail on the ['Data Analysis' page](https://github.com/banksemi/drunk-driving-detection/wiki/Data-Analysis).
-
-## Data Analysis Server
-
-- Path: /Test Project/Python Server
-- Language: Python
-
-  It is a server that judges whether or not to drunk driving on user data when a user request is received.
-
-  It is separate from the main server that processes real user information. It communicates with API Server through socket. Since this server is separate, it has the advantage of being able to run heavy process that require Python machine learning on different containers and PCs.
-
-
-## Web Application
-
-- Path: /Test Project/Web Application
-- Language: Angular8 (Javascript, HTML, CSS)
-
-  This is a WEB interface based on Angular8. Through this, the user can transmit data and check the results through various graphs.
-
-## Data Analysis (optional)
+### Data Analysis (optional)
 
 - Path: /Test Project/Python Analysis
 - Language: Python
