@@ -74,6 +74,6 @@ The elements here should always be running on the server.
 - Path: /Test Project/Python Analysis
 - Language: Python
 
-This is a note file(based on jupyter). It makes it easy to check the statistics of our dataset.
+  This is a note file(based on jupyter). It makes it easy to check the statistics of our dataset.
 
-However, it is not used in the actual service environment.
+  However, it is not used in the actual service environment.
