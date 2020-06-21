@@ -17,5 +17,6 @@
 <h1>Detail</h1>
 <ul>
 <li><a href="./API-List">1. Web API</a></li>
-<li>2. Used Framework</li>
+<li><a href="./New-API-Development">2. New API Development</a></li>
+<li>3. Used Framework</li>
 </ul>
