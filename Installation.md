@@ -34,9 +34,15 @@ Create a database to store user data using SQL File.
 
 Now we will start the API server to handle user requests.
 
-/Project/API Server 폴더를 서버에 복사하세요.
-가상 호스트 설정을 통해 현재 ip로 
+먼저, 우리는 아파치의 가상 호스트 기능을 통해 API 서버와 프론트엔드 서버를 분리할 것입니다.
 
+
+가상 호스트 설정
+httpd.conf 
+아파치 설치 디렉토리
+
+/Project/API Server/ㅁㄱ
+/Project/API Server 폴더를 가
 
 /Project/API Server 폴더를 Apache 2.4를 통해 가상 호스트로 등록하세요.
 
