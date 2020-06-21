@@ -14,7 +14,7 @@
 <li><a href="./Installation">2. Installation</a></li>
 </ul>
 
-<h1>Detail</h1>
+<h1>Development</h1>
 <ul>
 <li><a href="./API-List">1. Web API</a></li>
 <li><a href="./New-API-Development">2. New API Development</a></li>
