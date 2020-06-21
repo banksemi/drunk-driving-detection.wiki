@@ -99,6 +99,18 @@ So Users can access to 'http://127.0.0.1/' to check their health information.
 
 This works by communicating with the API server. You can install the analytics server on a computer with good performance.
 
+First, Install python packages.
+
+```
+pip install -r requirements.txt
+```
+And Run python server for analysis.
+
+```
+python Python_Server.py
+```
+The program will then automatically check the Data folder, build a data model and start the service.
+![image](https://user-images.githubusercontent.com/17453822/85230529-ccc0c400-b42b-11ea-9282-ef845174caf6.png)
 
 # 스마트폰 어플리케이션 빌드
 1. 안드로이드 스튜디오에서
