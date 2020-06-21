@@ -1,22 +1,28 @@
-필요한 장치
-- 안드로이드 기반 스마트폰
-- 타이젠 기반 스마트워치
-- 비콘 장치
+## Minimum requirements
+- **Hardware**
+    - Android-based smartphone
+    - Tizen-based smart watch
+    - Beacon
 
-테스트 하드웨어
-- 갤럭시 S5 & 갤럭시 노트 9
-- 타이젠 기반 스마트워치
-- i비콘
+- **Software**
+    - IDE
+        - Android Studio >= 3.0
+        - Tizen Studio
+        - Visual code (Angular 8)
+    - Back-end software
+        - 아파치 2.4
+        - PHP 7.0
+        - MariaDB 10
 
-테스트 IDE
-- 안드로이드 스튜디오 4.0 (193.6911.18.40.6514233, built on May 21, 2020) (SDK 29)
-- 타이젠 스튜디오
-- 비주얼 코드 (Angular 8)
+## Testing devices (verified)
+- Android Smartphone: Galaxy S5 & Galaxy Note 9
+- Tizen smartwatch: Samsung Galaxy watch, Samsung Gear S3
+- iBeacon
 
-백엔드 서버
-- 아파치 2.4
-- PHP 7.0
-- MariaDB 10
+## Testing IDE environment (verified)
+- Android Studio 4.0 (193.6911.18.40.6514233, built on May 21, 2020) (SDK 29)
+- Tizen Studio
+- Visual code (Angular 8)
 
 이 프로젝트는 크게 3개의 큰 프로젝트를 작동시켜야한다.
 3가지는 웹 서버(API+UI), 안드로이드(웹서버와 스마트워치 연결), 스마트워치(데이터 수집)이다.
