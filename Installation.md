@@ -19,10 +19,12 @@
 - Tizen smartwatch: Samsung Galaxy watch, Samsung Gear S3
 - iBeacon
 
-## Testing IDE environment (verified)
+## IDE for development (verified)
 - Android Studio 4.0 (193.6911.18.40.6514233, built on May 21, 2020) (SDK 29)
 - Tizen Studio
 - Visual code (Angular 8)
+
+
 
 이 프로젝트는 크게 3개의 큰 프로젝트를 작동시켜야한다.
 3가지는 웹 서버(API+UI), 안드로이드(웹서버와 스마트워치 연결), 스마트워치(데이터 수집)이다.
