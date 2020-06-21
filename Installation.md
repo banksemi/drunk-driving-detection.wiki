@@ -26,11 +26,11 @@
 
 # Installation
 
-## Install packages
-Install Apache 2.4, PHP 7.0, MariaDB 10, Python 3.5
+## API Server
 
+### Install packages
+Install Apache 2.4, PHP 7.0, MariaDB 10.
 
-## Setup API Server
 ### Setup Database
 Create a database to store user data using SQL File.
 Now we will start the API server to handle user requests.
@@ -66,7 +66,7 @@ This will serve to hide PHP files outside of `/API Server/api` from the user.
 
 **`/var/Web Server`** is a path to a web page server to view the current health status on a PC or smartphone.
 
-## Setup Front Server for PC & mobile
+## Front-end Server for PC and Mobile
 
 ### Install node.js
 To use npm, install node.js. 
@@ -95,7 +95,7 @@ Move 'dist folder' to '/var/webserver' (in vhost confing).
 
 So Users can access to 'http://127.0.0.1/' to check their health information.
 
-## Setup Data Analysis Server
+## Data Analysis Server
 
 This works by communicating with the API server. You can install the analytics server on a computer with good performance.
 
