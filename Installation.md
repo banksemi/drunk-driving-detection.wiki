@@ -25,17 +25,41 @@
 - Visual code (Angular 8)
 
 # Server Setting
+## Install packages
+Install Apache 2.4, PHP 7.0, MariaDB 10, Python 3.5
 
 
-Install Apache 2.4, PHP 7.0, MariaDB 10.
-
+## Setup API Server
+### Setup Database
 Create a database to store user data using SQL File.
-
-
 Now we will start the API server to handle user requests.
 
-먼저, 우리는 아파치의 가상 호스트 기능을 통해 API 서버와 프론트엔드 서버를 분리할 것입니다.
+### Setup Virtual hosts (web)
+First, we will separate the API server and the front-end server through Apache's virtual host.
 
+Open <code>/conf/httpd.conf</code>
+
+Uncomment to load the virtual host confing file.
+
+<pre>
+# Virtual hosts
+Include conf/extra/httpd-vhosts.conf
+</pre>
+
+We will add an API server and a front-end server.
+
+Now, <code>Open conf/extra/httpd-vhosts.conf</code>
+
+If you don't own a domain, use a port-based virtual host.
+
+```
+<VirtualHost *:80>
+    DocumentRoot /var/www/omeka-A
+</VirtualHost>
+<VirtualHost *:8081>
+    DocumentRoot /var/www/omeka-B`
+</VirtualHost>
+```
 
 가상 호스트 설정
 httpd.conf 
