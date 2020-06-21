@@ -11,7 +11,7 @@
 <ul>
 
 <li><a href="./Project-Structure">1. Project Structure</a></li>
-<li><a href="./Installation">2. Installation"</a></li>
+<li><a href="./Installation">2. Installation</a></li>
 </ul>
 
 <h1>Detail</h1>
