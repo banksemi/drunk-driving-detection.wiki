@@ -58,7 +58,7 @@ If you don't own a domain, use a port-based virtual host.
     DocumentRoot /var/API Server/api
 </VirtualHost>
 <VirtualHost *:80>
-    DocumentRoot /var/Web Server
+    DocumentRoot /var/webserver
 </VirtualHost>
 ```
 Now, When user requests `http://127.0.0.1:8081/Login.php`, Server will execute `/Project/API Server/api/Login.php`
@@ -66,11 +66,34 @@ This will serve to hide PHP files outside of `/API Server/api` from the user.
 
 **`/var/Web Server`** is a path to a web page server to view the current health status on a PC or smartphone.
 
-###
+## Setup Front Server for PC & mobile
 
-이 프로젝트는 크게 3개의 큰 프로젝트를 작동시켜야한다.
-3가지는 웹 서버(API+UI), 안드로이드(웹서버와 스마트워치 연결), 스마트워치(데이터 수집)이다.
+### Install node.js
+To use npm, install node.js. 
 
+[Download Link](https//nodejs.org/en/)
+
+Check npm.
+<pre>
+npm -v
+</pre>
+
+### Install Angular CLI
+<pre>
+npm install -g @angular/cli
+</pre>
+
+### Build This Project
+Move to `/Project/Web Application/', and build this project
+<pre>
+ng build
+</pre>
+
+So, You can get the built web server project file. (in /dist)
+
+Move 'dist folder' to '/var/webserver' (in vhost confing).
+
+So Users can access to 'http://127.0.0.1/' to check their health information.
 
 
 # 스마트폰 어플리케이션 빌드
