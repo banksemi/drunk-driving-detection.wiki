@@ -95,6 +95,10 @@ Move 'dist folder' to '/var/webserver' (in vhost confing).
 
 So Users can access to 'http://127.0.0.1/' to check their health information.
 
+## Setup Data Analysis Server
+
+This works by communicating with the API server. You can install the analytics server on a computer with good performance.
+
 
 # 스마트폰 어플리케이션 빌드
 1. 안드로이드 스튜디오에서
