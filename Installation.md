@@ -24,6 +24,23 @@
 - Tizen Studio
 - Visual code (Angular 8)
 
+# Server Setting
+
+
+Install Apache 2.4, PHP 7.0, MariaDB 10.
+
+Create a database to store user data using SQL File.
+
+
+Now we will start the API server to handle user requests.
+
+/Project/API Server 폴더를 서버에 복사하세요.
+가상 호스트 설정을 통해 현재 ip로 
+
+
+/Project/API Server 폴더를 Apache 2.4를 통해 가상 호스트로 등록하세요.
+
+
 
 
 이 프로젝트는 크게 3개의 큰 프로젝트를 작동시켜야한다.
