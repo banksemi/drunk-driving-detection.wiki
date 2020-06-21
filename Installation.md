@@ -10,7 +10,7 @@
         - Tizen Studio
         - Visual code (Angular 8)
     - Back-end software
-        - 아파치 2.4
+        - Apache 2.4
         - PHP 7.0
         - MariaDB 10
 
