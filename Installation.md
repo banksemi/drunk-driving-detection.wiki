@@ -50,7 +50,7 @@ Include conf/extra/httpd-vhosts.conf
 
 We will add an API server and a front-end server.
 
-<code>Open conf/extra/httpd-vhosts.conf</code>
+Open <code>conf/extra/httpd-vhosts.conf</code>
 
 If you don't own a domain, use a port-based virtual host.
 
