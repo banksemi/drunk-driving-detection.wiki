@@ -25,9 +25,10 @@ So you need code that stores the results in <code>**$resultMessage**</code>.
 # Example
 
 ## API that returns user information
+
 ### Requirements
--The API can be executed while logged in.
--The API reads the user's information and returns it.
+- The API can be executed while logged in.
+- The API reads the user's information and returns it.
 
 ```
 <?
