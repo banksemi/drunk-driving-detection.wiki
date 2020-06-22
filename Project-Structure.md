@@ -1,5 +1,6 @@
 This page describes the overall structure of the project.
 
+It consists of several major projects to achieve [System Architecture](./System-Architecture).
 # Server
 
 ### 1. Web Application Server
