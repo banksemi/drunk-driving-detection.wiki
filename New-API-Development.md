@@ -1,4 +1,4 @@
-# How do you develop a new API?
+# How to develop a new API
 The API code for user is stored in the /Project/API Server/api/ folder. Therefore, to create a new API, simply add a php file in the corresponding folder.
 
 ### Basic steps
