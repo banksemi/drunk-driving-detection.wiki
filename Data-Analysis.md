@@ -9,24 +9,24 @@ The data collected is as follows:
 * Light Sensor: smartwatch light
 
 The data sent to the smartphone to String (JSON) format.
-<pre>
+```json
 {
-   'heartRate':'64',
-   'light': 234,
-   'motion':{
-      'gyroscope':{
-         'x':0,
-         'y':0,
-         'z':0
+   "heartRate":64,
+   "light": 234,
+   "motion":{
+      "gyroscope":{
+         "x":0,
+         "y":0,
+         "z":0
       },
-      'gyroscopeRotation':{
-         'x':0,
-         'y':0,
-         'z':0
+      "gyroscopeRotation":{
+         "x":0,
+         "y":0,
+         "z":0
       }
    }
 }
-</pre>
+```
 
 # Data Analysis
 We classify this data using machine learning.
