@@ -56,7 +56,7 @@ data[htype].append({'name':name, 'data': create_clip(temp, 0, max_time)})
 
 
 
-## How to change the predictive model
+## How to change the prediction model
 
 - This is implemented in the `train()` function.
 - If the model you want to change follows **sklearn's interface**, simply change the code below.
@@ -67,7 +67,7 @@ model = DecisionTreeClassifier(max_depth=7)
 
 - But you can also take advantage of new libraries like TensorFlow.
     - In that case, you need to build a new model in that area.
-    - In this process, you need a new preprocessing code for your model!!
+    - In this process, you need a **new preprocessing code** for your model!!
     - These models should also be modified with the predict() code.
     - In the code below, write your prediction code according to the model you have implemented.
 
