@@ -40,7 +40,7 @@ In function read(htype, name)
                 print("{} ({}~{})".format(name,i , i+j))
                 data[htype].append({'name':"{} ({}~{})".format(name,i , i+j), 'data': create_clip(temp, i, i + j)})
             except:
-                print("에러")
+                print("Error")
             if (i + j > max_time):
                 break;
 ```
