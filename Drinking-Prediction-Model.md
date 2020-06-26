@@ -30,7 +30,7 @@ def data_load():
 - However, this process can cause overfitting problems.
 - So if you want to disable the clipping function, delete the code below.
 
-In function read(htype, name)
+In function `read(htype, name)`
 
 ```python
 
