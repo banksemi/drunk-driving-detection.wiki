@@ -1,4 +1,4 @@
-# How can I change my drinking prediction model?
+# How can you change my drinking prediction model?
 
 We can do this to improve the performance of our drinking prediction model.
 
