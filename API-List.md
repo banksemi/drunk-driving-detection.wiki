@@ -45,7 +45,7 @@ Name: `Logout.php`
 Example:
 
 ```http
-/Logout.php
+GET /Logout.php
 ```
 
 **Returns:**
@@ -64,7 +64,7 @@ Name: `GetServerInfo.php`
 Example:
 
 ```http
-/GetServerInfo.php
+GET /GetServerInfo.php
 ```
 
 **Returns:**
@@ -85,7 +85,7 @@ Name: `GetUserInfo.php`
 Example:
 
 ```http
-/GetUserInfo.php
+GET /GetUserInfo.php
 ```
 
 **Returns:**
@@ -115,7 +115,7 @@ Name: `Test.php`
 Example:
 
 ```http
-/Test.php
+POST /Test.php
 ```
 
 **Parameters:**
