@@ -32,9 +32,27 @@
 ### Install packages
 Install Apache 2.4, PHP 7.0, MariaDB 10.
 
+
 ### Setup Database
 Create a database to store user data using SQL File.
 Now we will start the API server to handle user requests.
+
+
+### Setup Config
+You need to connect that Mysql to the API server.
+
+Copy config_template.php file to config.php
+```
+cp "/Project/API Server/config_template.php" "/Project/API Server/config.php"
+```
+
+Update mysql information
+```php
+    MysqlSetting::$serverDomain = "localhost";
+    MysqlSetting::$username = "banksemi";
+    MysqlSetting::$password = "mysqlpassword";
+    MysqlSetting::$database = "gachon_project";
+```
 
 ### Setup Virtual hosts & (web)
 First, we will separate the API server and the front-end server through Apache's virtual host.
@@ -80,15 +98,16 @@ npm -v
 </pre>
 
 ### Install Angular CLI
-<pre>
+```
 npm install -g @angular/cli
-</pre>
+```
 
 ### Build This Project
 Move to `/Project/Web Application/', and build this project
-<pre>
+
+```
 ng build
-</pre>
+```
 
 So, You can get the built web server project file. (in /dist)
 
@@ -112,3 +131,11 @@ python Python_Server.py
 ```
 The program will then automatically check the Data folder, build a data model and start the service.
 ![image](https://user-images.githubusercontent.com/17453822/85230529-ccc0c400-b42b-11ea-9282-ef845174caf6.png)
+
+Finally, connect the Python server to the API server.
+
+Open /Project/API Server/config.php and change `PythonServerIP`
+
+```
+Setting::$PythonServerIP = "127.0.0.1";
+```
