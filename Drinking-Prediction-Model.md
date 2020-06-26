@@ -2,7 +2,7 @@
 
 We can do this to improve the performance of our drinking prediction model.
 
-First of all, you only need to edit'/Project/Python Server/Python Server/train.py'
+First of all, you only need to edit **'/Project/Python Server/Python Server/train.py'**
 
 And, By looking at the items below, you can easily modify your drinking prediction code.
 
