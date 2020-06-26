@@ -5,13 +5,13 @@ The API code for user is stored in the /Project/API Server/api/ folder. Therefor
 First add the sentence below.
 
 This serves to load the various modules required by the API.
-```
+```php
 include_once("../index.php");
 ```
 
 
 Then you need to specify the permissions of the API.
-```
+```php
 APILevel::Need(APILevel::student);
 ```
 If you want to create a non-login(guest) enabled API, you can use <code>APILevel::**guest**</code> instead of <code>APILevel::**student**</code>.
@@ -30,7 +30,7 @@ So you need code that stores the results in <code>**$resultMessage**</code>.
 - The API can be executed while logged in.
 - The API reads the user's information and returns it.
 
-```
+```php
 <?
     include_once("../index.php");
     APILevel::Need(APILevel::student);
