@@ -11,7 +11,7 @@ And, By looking at the items below, you can easily modify your drinking predicti
 - You can change the path of `search("../../../Data", paths)`
 - And this project recognizes the labeling information using words in the file name.
 - Therefore, you can extend to more class prediection by modifying `path.find("class")`
-```
+```python
 def data_load():
     paths = []
     search("../../../Data", paths)
@@ -31,7 +31,8 @@ def data_load():
 - So if you want to disable the clipping function, delete the code below.
 
 In function read(htype, name)
-```
+
+```python
     for i in range(0,1000,10):
         if (i > max_time - 15):
             break;
@@ -45,8 +46,11 @@ In function read(htype, name)
                 break;
 ```
 
+
 The original dataset is loaded by this.
-```
+
+
+```python
 data[htype].append({'name':name, 'data': create_clip(temp, 0, max_time)})
 ```
 
@@ -56,7 +60,8 @@ data[htype].append({'name':name, 'data': create_clip(temp, 0, max_time)})
 
 - This is implemented in the `train()` function.
 - If the model you want to change follows **sklearn's interface**, simply change the code below.
-```
+
+```python
 model = DecisionTreeClassifier(max_depth=7)
 ```
 
@@ -65,12 +70,13 @@ model = DecisionTreeClassifier(max_depth=7)
     - In this process, you need a new preprocessing code for your model!!
     - These models should also be modified with the predict() code.
     - In the code below, write your prediction code according to the model you have implemented.
-```
+
+```python
 def predict(data):
     global min_max_scaler, model
-    X = GetFeature(None, data);
-    if (X is None):
+    x = GetFeature(None, data);
+    if (x is None):
         return "Need more data"
-    X_min_max_scaled = min_max_scaler.transform([X])
-    return model.predict(X_min_max_scaled)[0]
+    x_min_max_scaled = min_max_scaler.transform([x])
+    return model.predict(x_min_max_scaled)[0]
 ```
