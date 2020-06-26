@@ -33,6 +33,9 @@ def data_load():
 In function read(htype, name)
 
 ```python
+
+   ...
+ 
     for i in range(0,1000,10):
         if (i > max_time - 15):
             break;
